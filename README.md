@@ -21,7 +21,7 @@ pip install -r requirements.txt
 ```
 
 Create `backend/.env`:
-
+- *The endpoint has been committed into repo intentionally for future references. However, the resource/key doesn't exist as it's deleted.*
 ```
 AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com
 AZURE_OPENAI_API_KEY=your-api-key
